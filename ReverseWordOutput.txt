@@ -1,0 +1,8 @@
+Please enter a set of words separated by spaces, with the last word being quit: 
+smooth jazz java potato chips quit
+smooth does not work!
+jazz does not work!
+java works!
+potato works!
+chips does not work!
+Do you want to process a new list of words? Enter yes to continue, or no to end process: no

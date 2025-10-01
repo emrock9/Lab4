@@ -1,0 +1,14 @@
+Please enter a whole number: 100
+Please enter F or C (celsius or farenheit): V
+Invalid unit. Please enter F or C: 
+Please enter F or C (celsius or farenheit): F
+100 F = 37.8 C
+Would you like to convert another temperature (Y/N)?: Y
+Please enter a whole number: 212
+Please enter F or C (celsius or farenheit): F
+212 F = 100.0 C
+Would you like to convert another temperature (Y/N)?: Y
+Please enter a whole number: 0
+Please enter F or C (celsius or farenheit): C
+0 C = 32.0 F
+Would you like to convert another temperature (Y/N)?: 

@@ -1,0 +1,10 @@
+Enter the max width for the diamond: 8
+    *
+   ***
+  *****
+ *******
+*********
+ *******
+  *****
+   ***
+    *
